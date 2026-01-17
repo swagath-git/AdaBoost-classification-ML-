@@ -25,7 +25,8 @@ The notebook was created for learning and hands-on practice with ensemble models
    1. The model performance is evaluated using:
    2. Accuracy score
    3. Confusion Matrix
-   4. Classification Report
+   4. Classification Report.
+      
 These metrics help in understanding how AdaBoost improves classification performance.
 
 # Purpose of This Project
