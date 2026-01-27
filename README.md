@@ -1,8 +1,8 @@
 # Machine Learning – AdaBoost Classification
 
 # Project Description
-This repository contains a practice implementation of the AdaBoost classification algorithm using Python.
-The notebook was created for learning and hands-on practice with ensemble models and machine learning workflows.
+This repository contains a practice implementation of the AdaBoost classification algorithm using Python
+The notebook was created for learning and hands-on practice with ensemble models and machine learning workflows
 
 # The focus of this project is:
    1. Understanding AdaBoost
@@ -25,7 +25,7 @@ The notebook was created for learning and hands-on practice with ensemble models
    1. The model performance is evaluated using:
    2. Accuracy score
    3. Confusion Matrix
-   4. Classification Report.
+   4. Classification Report
       
 These metrics help in understanding how AdaBoost improves classification performance.
 
