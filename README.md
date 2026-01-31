@@ -41,4 +41,4 @@ These metrics help in understanding how AdaBoost improves classification perform
 
 
 # NOTE : 
-       - This project is created for learning and practice purpose
+   - This project is created for learning and practice purpose
